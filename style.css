@@ -1,0 +1,148 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    text-align: center;
+}
+#name{
+    background-color: rgb(4, 4, 73);
+    height: 4rem;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 25px;
+    text-align: center;
+    color: #fff;
+    line-height: 4rem;
+}
+
+img{
+    height: 150px;
+    width: 150px;
+    border-radius: 50%;
+    object-fit:cover;
+}
+.choice{
+    height: 165px;
+    width: 165px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.choice:hover{
+    cursor: pointer;
+    border: 3px;
+   background-color:rgb(4, 4, 73);
+}
+.choices{
+    display: flex;
+    text-align: center;
+    justify-content: center;
+    gap: 3rem;
+    margin-top: 4rem;
+}
+.score-board{
+    display:flex;
+    align-items: center;
+    justify-content: center;
+    gap: 5rem;
+    margin-top: 5rem;
+    font-size: 2rem;
+}
+#userscore,#compscore{
+    font-size: 4rem;
+}
+.msg-container{
+    margin-top: 5rem;
+}
+#msg{
+     
+    background-color: rgb(4, 4, 73);
+    color: #fff;
+    font-size: 1.5rem;
+    display: inline;
+    padding:1rem;
+    border-radius: 1rem;
+
+}
+/* ========================= */
+/* Responsive Design */
+/* ========================= */
+
+/* Tablet */
+@media (max-width: 768px){
+
+    #name{
+        font-size: 1.6rem;
+    }
+
+    .choices{
+        gap: 2rem;
+    }
+
+    .choice{
+        height: 140px;
+        width: 140px;
+    }
+
+    img{
+        height: 125px;
+        width: 125px;
+    }
+
+    .score-board{
+        gap: 3rem;
+        font-size: 1.5rem;
+    }
+
+    #userScore,
+    #compScore{
+        font-size: 3rem;
+    }
+
+    #msg{
+        font-size: 1.2rem;
+    }
+}
+
+/* Mobile */
+@media (max-width: 480px){
+
+    #name{
+        font-size: 1.2rem;
+        line-height: 3.5rem;
+    }
+
+    .choices{
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        flex-direction: column;
+        gap: 1.5rem;
+        margin-top: 2rem;
+    }
+
+    .choice{
+        height: 120px;
+        width: 120px;
+    }
+
+    img{
+        height: 105px;
+        width: 105px;
+    }
+
+    .score-board{
+        flex-direction: column;
+        gap: 1.5rem;
+        margin-top: 2rem;
+    }
+
+    #userScore,
+    #compScore{
+        font-size: 2.5rem;
+    }
+
+    #msg{
+        font-size: 1rem;
+        padding: 0.8rem 1.2rem;
+    }
+}
